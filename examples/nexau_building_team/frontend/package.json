@@ -13,7 +13,7 @@
     "highlight.js": "^11.11.1",
     "js-yaml": "^4.1.1",
     "lucide-react": "^0.575.0",
-    "mermaid": "^11.12.3",
+    "mermaid": "^13.0.0",
     "partial-json": "^0.1.7",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
